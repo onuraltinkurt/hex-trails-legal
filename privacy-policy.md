@@ -1,7 +1,5 @@
 # Privacy Policy
 
-This Privacy Policy applies to Hex Trails version 1.2 and later.
-
 This privacy policy is applicable to the Hex Trails app (hereinafter referred to as "Application") for mobile devices, which was developed by ONUR ALTINKURT (hereinafter referred to as "Service Provider") as a Freemium service. This service is provided "AS IS".
 
 The Service Provider is based in the United Kingdom, and this Application is offered to users in the UK and internationally. This policy is written to comply with the UK General Data Protection Regulation (UK GDPR), the Data Protection Act 2018, and the EU General Data Protection Regulation (EU GDPR).
@@ -24,11 +22,11 @@ The Application offers optional in-app purchases (including gold packs and a "Re
 
 Hex Trails uses Unity **LevelPlay**, including ironSource Exchange and Unity Ads, to display ads. Unity and its ad partners may process your IP address, device type, operating system, advertising identifiers (including the IDFA where permitted), and information about app usage and ad interactions. They may use this information to deliver and measure ads, prevent fraud, and estimate your country or region from your IP address.
 
-**Personalized Ads** and **Gameplay Analytics** are optional. You can decline either or both and still play. You can change your choices at any time in **Settings → Privacy Choices**.
+Personalized Ads are optional. See the consent section below for where to change your choice in your version of the game.
 
 If you turn off Personalized Ads, Hex Trails sends that choice to LevelPlay. You may still see non-personalized ads. Unity and its ad partners may still process device and ad activity data for ad delivery, measurement, and fraud prevention. Apple’s App Tracking Transparency permission is separate. Your in-game choices cannot override your iOS tracking settings.
 
-**Remove Ads** stops Hex Trails from loading or showing banner and interstitial ads once the game confirms your purchase or restoration. Rewarded ads remain optional. LevelPlay may load them in advance, so Unity and its ad partners may process the data described above even if you never choose to watch a rewarded ad. The purchase does not change your privacy choices.
+**Remove Ads** stops banner and interstitial ads from being shown once the game confirms your purchase or restoration. Starting with **version 1.2**, the game also stops loading those ads. Rewarded ads remain optional. LevelPlay may load them in advance, so Unity and its ad partners may process the data described above even if you never choose to watch a rewarded ad. The purchase does not change your privacy choices.
 
 For details, see [Unity’s privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
 
@@ -42,7 +40,9 @@ The Application does not use Artificial Intelligence (AI) technologies to proces
 
 ## Analytics and crash reporting
 
-If you allow Gameplay Analytics, the Application uses Unity Analytics to understand how people use the game and to improve the gameplay experience. Unity Analytics may process gameplay and usage data, device information, and technical identifiers. See [Unity’s privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) for more information.
+**Before version 1.2**, Hex Trails does not use Unity Analytics for gameplay analytics.
+
+**Version 1.2 and later** use Unity Analytics only if you allow Gameplay Analytics. We use it to understand how people play and improve the game. Unity Analytics may process gameplay and usage data, device information, and technical identifiers. See [Unity’s privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) for more information.
 
 The Application does not integrate a separate crash-reporting service. Apple's operating-system crash reports are handled by Apple according to your device's iOS diagnostics settings.
 
@@ -53,7 +53,7 @@ Our advertising partner (Unity's LevelPlay / ironSource SDK, its Ad Quality comp
 The Application shares information with the following third parties as described above:
 
 *   Apple — for Game Center (leaderboard, player identity), in-app purchase processing, and iCloud sync of game progress data.
-*   Unity Analytics — for gameplay and usage measurement.
+*   Unity Analytics — for gameplay and usage measurement in version 1.2 and later, with your consent.
 *   Unity (LevelPlay mediation, which includes ironSource Exchange and Unity Ads) — for ad mediation and delivery of advertisements, which may involve sharing device and advertising identifiers, and IP-derived approximate location, with Unity's ad sources.
 
 The Service Provider may also disclose information:
@@ -85,7 +85,7 @@ You also have the right to lodge a complaint with the UK's data protection regul
 
 Uninstalling the Application stops it from sending new data. To request access to or deletion of previously collected gameplay analytics data, contact hextrailsgame@gmail.com. You can also take the following steps.
 
-*   Turn off Personalized Ads or Gameplay Analytics in **Settings → Privacy Choices**.
+*   Turn off Personalized Ads or, where available, Gameplay Analytics using the settings listed in the consent section below.
 *   Disable Game Center for the Application in your device's Settings.
 *   Reset or limit your advertising identifier through your device's Settings.
 *   Disable iCloud sync for the Application via your device's Settings under Apple ID → iCloud.
@@ -110,7 +110,10 @@ This Privacy Policy may be updated from time to time. Any changes will be reflec
 
 ## How do you give or withdraw consent?
 
-Accepting the Terms and Conditions and Privacy Policy on the welcome screen does not grant permission for personalized ads, gameplay analytics, or tracking through Apple’s App Tracking Transparency framework. You can give or withdraw consent for Personalized Ads and Gameplay Analytics independently in **Settings → Privacy Choices**. You can manage tracking permission in your iOS settings.
+*   **Before version 1.2.** You can change your ad personalization preference in **Settings → Personalized Ads**.
+*   **Version 1.2 and later.** You can allow or decline **Personalized Ads** and **Gameplay Analytics** independently and still play. You can change either choice in **Settings → Privacy Choices**. Accepting the Terms and Conditions and Privacy Policy on the welcome screen does not grant either permission.
+
+You can manage Apple’s App Tracking Transparency permission separately in your iOS settings.
 
 ## How can you contact us?
 
