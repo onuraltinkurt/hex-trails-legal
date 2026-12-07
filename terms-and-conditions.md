@@ -1,10 +1,12 @@
-# Terms & Conditions
+# Terms and Conditions
 
-**Effective Date: 2026-09-23**
+**Effective Date: 2026-12-07**
 
 These Terms apply to **Hex Trails** (the “Application”), provided by **Onur Altinkurt**, based in the United Kingdom (“we”, “us”, or “our”). Hex Trails is a free-to-download game with advertising and optional in-app purchases.
 
 Please read these Terms before using the Application. They explain how the game and its optional services work. Nothing in these Terms excludes or limits any mandatory consumer rights that apply to you.
+
+In version 1.2 and later, please accept these Terms and Conditions and our [Privacy Policy](https://onuraltinkurt.github.io/hex-trails-legal/privacy-policy) when prompted to play Hex Trails.
 
 ## Apple’s Standard License Agreement
 
@@ -22,7 +24,7 @@ Hex Trails offers optional gold packs and a **Remove Ads** purchase. The availab
 
 Gold packs are consumable purchases. Gold and boosters are virtual items for use within Hex Trails; they are not money, cannot be redeemed for cash, and are not offered for sale or transfer between players. Your statutory rights relating to purchased digital content remain unaffected.
 
-**Remove Ads** is a one-time, non-consumable purchase that disables banner and interstitial advertisements in the Application. Optional rewarded advertisements remain available if you choose to watch them to receive an in-game reward. Remove Ads does not remove these optional rewarded opportunities.
+**Remove Ads** is a one-time, non-consumable purchase that stops banner and interstitial ads from being shown once Hex Trails confirms your purchase or restoration. Starting with version 1.2, the game also stops loading those ads. Rewarded ads remain optional and may load in advance. Your privacy choices still apply.
 
 ### Restoring Purchases
 
@@ -34,13 +36,11 @@ If a purchased item is not delivered or a purchase does not work as expected, co
 
 ## Advertising and Your Choices
 
-The Application uses Unity LevelPlay, including ironSource Exchange and Unity Ads as advertising sources. Advertisements and rewarded opportunities depend on availability and may not always be available.
+Hex Trails uses Unity LevelPlay, including ironSource Exchange and Unity Ads, to display ads. You may still see non-personalized ads if you decline personalized advertising. Ads and rewards depend on availability.
 
-Users without a saved advertising preference are asked whether they agree to personalised advertising, regardless of their country or region. You can accept or decline and change your preference at any time in **Settings → Personalized Ads**. Existing saved preferences are retained when the Application is updated. Declining personalised advertising does not itself remove advertisements.
+Before version 1.2, you can manage ad personalization in **Settings → Personalized Ads**. In version 1.2 and later, you can manage **Personalized Ads** and **Gameplay Analytics** independently in **Settings → Privacy Choices**.
 
-Apple’s App Tracking Transparency permission is separate from this in-app preference. Accepting these Terms or using the Application does not grant advertising consent or ATT permission, and the in-app preference does not override a refusal of ATT permission.
-
-See our [Privacy Policy](https://onuraltinkurt.github.io/hex-trails-legal/privacy-policy) for information about data processing and advertising choices.
+Accepting these Terms does not give consent to personalized ads, gameplay analytics, or tracking through Apple’s App Tracking Transparency framework. You can manage Apple’s tracking permission in your iOS settings. For more information, see our [Privacy Policy](https://onuraltinkurt.github.io/hex-trails-legal/privacy-policy).
 
 ## Game Progress, iCloud, and Game Center
 
@@ -60,7 +60,7 @@ You are responsible for any mobile data or roaming charges under your agreement 
 
 ## Third-Party Services
 
-Hex Trails uses Apple services for App Store purchases, Game Center, and iCloud, and Unity services for advertising. These services are subject to their providers’ applicable terms and privacy policies, including:
+Hex Trails uses Apple services for App Store purchases, Game Center, and iCloud, and Unity services for advertising. Starting with version 1.2, Hex Trails also uses Unity Analytics if you allow Gameplay Analytics. These services are subject to their providers’ applicable terms and privacy policies, including:
 
 - [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
 - [Apple iCloud Terms and Conditions](https://www.apple.com/legal/internet-services/icloud/)
@@ -93,5 +93,5 @@ We may update these Terms to reflect changes to the Application, its services, o
 
 For questions about these Terms, game progress, or purchases, contact:
 
-**Onur Altinkurt**
+**Onur Altinkurt**  
 **Email:** hextrailsgame@gmail.com
